@@ -1,0 +1,17 @@
+{
+  "upstream_issue": "https://github.com/godotengine/godot/issues/27765",
+  "upstream_pr": "https://github.com/godotengine/godot/pull/109498",
+  "project": "godotengine/godot",
+  "tags": [
+    "bugfix",
+    "windows-export",
+    "rcedit",
+    "wine"
+  ],
+  "state": "open",
+  "dates": {
+    "discovered": "",
+    "fixed": "",
+    "merged": ""
+  }
+}
